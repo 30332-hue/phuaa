@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Portfolio ศุกฤตา วิทยะวรภัทร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Sarabun','sans-serif']},colors:{cream:'#f7f3ea',sand:'#e8dfca',bark:'#5b4630',moss:'#4a6741',mossdark:'#385032'}}}}</script>
+</head>
+<body class="font-sans bg-cream text-bark">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-sand">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-bold text-lg">ศุกฤตา<span class="text-moss">.portfolio</span></a>
+<button id="menuBtn" class="md:hidden p-2 text-2xl" aria-label="เมนู">☰</button>
+<nav id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-cream md:bg-transparent p-4 md:p-0 border-b md:border-0 border-sand text-sm font-semibold md:gap-1"><a href="index.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">หน้าแรก</a><a href="about.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">เกี่ยวกับฉัน</a><a href="projects.html" class="block md:inline-block px-3 py-2 rounded-full bg-moss text-white">ผลงาน</a><a href="activities.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ติดต่อ</a></nav>
+</div></header>
+
+<section class="max-w-6xl mx-auto px-4 py-12"><h1 class="text-3xl font-bold">ผลงานและโครงงาน</h1>
+<div class="flex flex-wrap gap-2 mt-6"><button class="f px-5 py-2 rounded-full border-2 border-moss font-semibold" data-f="all">ทั้งหมด</button><button class="f px-5 py-2 rounded-full border-2 border-moss font-semibold" data-f="วิชาการ">วิชาการ</button><button class="f px-5 py-2 rounded-full border-2 border-moss font-semibold" data-f="กิจกรรม">กิจกรรม</button><button class="f px-5 py-2 rounded-full border-2 border-moss font-semibold" data-f="สร้างสรรค์">สร้างสรรค์</button></div>
+<div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8"><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์: ถ่านชีวภาพจากเปลือกผลไม้" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">วิชาการ</span><h3 class="font-bold mt-3 flex-1">โครงงานวิทยาศาสตร์: ถ่านชีวภาพจากเปลือกผลไม้</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="โครงงานวิทยาศาสตร์: ถ่านชีวภาพจากเปลือกผลไม้" data-desc="ศึกษาการผลิตถ่านชีวภาพจากเปลือกผลไม้เพื่อลดขยะอินทรีย์ ทดลองเปรียบเทียบค่าความร้อนและเวลาเผาไหม้ 3 สูตร ได้รางวัลชนะเลิศระดับโรงเรียน" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">วิชาการ</span><h3 class="font-bold mt-3 flex-1">แอปพลิเคชันจัดการเวลาอ่านหนังสือ</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" data-desc="พัฒนาเว็บแอปด้วย HTML/CSS/JavaScript ช่วยวางแผนตารางอ่านหนังสือ มีระบบจับเวลาและสรุปสถิติ ทดลองใช้กับเพื่อน 30 คน" data-img="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="งานวิจัย: พฤติกรรมการเรียนออนไลน์ของนักเรียน ม.ปลาย" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">วิชาการ</span><h3 class="font-bold mt-3 flex-1">งานวิจัย: พฤติกรรมการเรียนออนไลน์ของนักเรียน ม.ปลาย</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="งานวิจัย: พฤติกรรมการเรียนออนไลน์ของนักเรียน ม.ปลาย" data-desc="สำรวจนักเรียน 200 คน วิเคราะห์ด้วยสถิติเชิงพรรณนาและนำเสนอผลในงานวิชาการของโรงเรียน" data-img="https://images.unsplash.com/photo-513258496099-48168024aec0?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="กิจกรรม">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="ประธานโครงการค่ายอาสาพัฒนาชุมชน" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">กิจกรรม</span><h3 class="font-bold mt-3 flex-1">ประธานโครงการค่ายอาสาพัฒนาชุมชน</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="ประธานโครงการค่ายอาสาพัฒนาชุมชน" data-desc="วางแผนและบริหารทีมงาน 25 คน จัดกิจกรรมซ่อมแซมห้องสมุดและสอนน้อง ๆ ในชุมชน" data-img="https://images.unsplash.com/photo-517048676732-d65bc937f952?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="กิจกรรม">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="โครงการจิตอาสา: ปันน้ำใจสู่ชุมชน" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">กิจกรรม</span><h3 class="font-bold mt-3 flex-1">โครงการจิตอาสา: ปันน้ำใจสู่ชุมชน</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="โครงการจิตอาสา: ปันน้ำใจสู่ชุมชน" data-desc="รวบรวมสิ่งของบริจาคและจัดกิจกรรมจิตอาสาต่อเนื่อง 1 ปีการศึกษา" data-img="https://images.unsplash.com/photo-559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-2xl overflow-hidden shadow flex flex-col" data-cat="สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="นิทรรศการศิลปะ: เมืองในสายตาวัยรุ่น" class="w-full aspect-video object-cover">
+<div class="p-5 flex flex-col flex-1"><span class="text-xs bg-sand rounded-full px-3 py-1 self-start">สร้างสรรค์</span><h3 class="font-bold mt-3 flex-1">นิทรรศการศิลปะ: เมืองในสายตาวัยรุ่น</h3>
+<button class="detail mt-4 bg-moss hover:bg-mossdark text-white rounded-full py-2 font-semibold" data-title="นิทรรศการศิลปะ: เมืองในสายตาวัยรุ่น" data-desc="ออกแบบและจัดแสดงผลงานภาพวาดและภาพถ่ายเล่าเรื่องเมืองรอบตัว ในนิทรรศการของโรงเรียน" data-img="https://images.unsplash.com/photo-513364776144-60967b0f800f?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article></div></section>
+<!-- ===== MODAL ===== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+<div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-auto relative">
+<button id="close" class="absolute top-3 right-3 bg-white/90 rounded-full w-9 h-9 text-xl shadow" aria-label="ปิด">✕</button>
+<!-- รูปใน Modal จะดึงมาจากรูปของการ์ดแต่ละใบ (data-img) -->
+<img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+<div class="p-6"><h2 id="mTitle" class="text-2xl font-bold"></h2><p id="mDesc" class="mt-3 leading-relaxed"></p></div></div></div>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-mossdark text-cream mt-16"><div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+<p>© 2026 ศุกฤตา วิทยะวรภัทร · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p><p>Portfolio สำหรับ TCAS รอบ Portfolio</p></div></footer>
+<script>
+const fb="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80";
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>{i.src=fb},{once:true});if(i.complete&&!i.naturalWidth)i.src=fb});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+
+const fs=document.querySelectorAll('.f'),cs=document.querySelectorAll('.card');
+function setF(k){fs.forEach(b=>{const on=b.dataset.f===k;b.classList.toggle('bg-moss',on);b.classList.toggle('text-white',on)});cs.forEach(c=>c.classList.toggle('hidden',k!=='all'&&c.dataset.cat!==k))}
+fs.forEach(b=>b.onclick=()=>setF(b.dataset.f));setF('all');
+const m=document.getElementById('modal');
+document.querySelectorAll('.detail').forEach(b=>b.onclick=()=>{mImg.src=b.dataset.img;mTitle.textContent=b.dataset.title;mDesc.textContent=b.dataset.desc;m.classList.remove('hidden')});
+close.onclick=()=>m.classList.add('hidden');m.onclick=e=>{if(e.target===m)m.classList.add('hidden')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.add('hidden')});</script>
+</body>
+</html>

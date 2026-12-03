@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio ศุกฤตา วิทยะวรภัทร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Sarabun','sans-serif']},colors:{cream:'#f7f3ea',sand:'#e8dfca',bark:'#5b4630',moss:'#4a6741',mossdark:'#385032'}}}}</script>
+</head>
+<body class="font-sans bg-cream text-bark">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-sand">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-bold text-lg">ศุกฤตา<span class="text-moss">.portfolio</span></a>
+<button id="menuBtn" class="md:hidden p-2 text-2xl" aria-label="เมนู">☰</button>
+<nav id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-cream md:bg-transparent p-4 md:p-0 border-b md:border-0 border-sand text-sm font-semibold md:gap-1"><a href="index.html" class="block md:inline-block px-3 py-2 rounded-full bg-moss text-white">หน้าแรก</a><a href="about.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">เกี่ยวกับฉัน</a><a href="projects.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ผลงาน</a><a href="activities.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ติดต่อ</a></nav>
+</div></header>
+
+<!-- ===== HERO ===== -->
+<section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+<div><p class="text-moss font-semibold">Student Portfolio · TCAS</p>
+<h1 class="text-4xl md:text-5xl font-bold leading-tight mt-2">สวัสดีค่ะ ฉันชื่อ<br>ศุกฤตา วิทยะวรภัทร</h1>
+<p class="mt-4 text-lg">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: <b>คณะนิเทศศาสตร์ มหาวิทยาลัยจุฬาลงกรณ์</b></p>
+<div class="mt-8 flex flex-wrap gap-3"><a href="projects.html" class="bg-moss hover:bg-mossdark text-white px-6 py-3 rounded-full font-semibold">ดูผลงาน</a><a href="contact.html" class="border-2 border-moss text-moss hover:bg-moss hover:text-white px-6 py-3 rounded-full font-semibold">ติดต่อฉัน</a></div></div>
+<div class="flex justify-center">
+<!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: image/S__3407899.jpg -->
+<img src="image/S__3407899.jpg" alt="รูปโปรไฟล์" class="w-72 h-72 md:w-96 md:h-96 object-cover rounded-full border-8 border-sand shadow-xl"></div>
+</section>
+<!-- ===== ผลงานเด่น ===== -->
+<section class="max-w-6xl mx-auto px-4"><h2 class="text-2xl font-bold mb-6">ผลงานเด่น</h2><div class="grid md:grid-cols-3 gap-6"><article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project1.jpg -->
+<img src="image/S__3407891.jpg" alt="โครงงานวิทยาศาสตร์: ถ่านชีวภาพจากเปลือกผลไม้" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs bg-sand rounded-full px-3 py-1">วิชาการ</span><h3 class="font-bold mt-3">โครงงานวิทยาศาสตร์: ถ่านชีวภาพจากเปลือกผลไม้</h3><a href="projects.html" class="text-moss text-sm font-semibold mt-2 inline-block">ดูรายละเอียด →</a></div></article><article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project2.jpg -->
+<img src="image/S__3407888.jpg" alt="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs bg-sand rounded-full px-3 py-1">วิชาการ</span><h3 class="font-bold mt-3">แอปพลิเคชันจัดการเวลาอ่านหนังสือ</h3><a href="projects.html" class="text-moss text-sm font-semibold mt-2 inline-block">ดูรายละเอียด →</a></div></article><article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition">
+<!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project4.jpg -->
+<img src="image/S__3989506.jpg" alt="ประธานโครงการค่ายอาสาพัฒนาชุมชน" class="w-full aspect-video object-cover">
+<div class="p-5"><span class="text-xs bg-sand rounded-full px-3 py-1">กิจกรรม</span><h3 class="font-bold mt-3">ประธานโครงการค่ายอาสาพัฒนาชุมชน</h3><a href="projects.html" class="text-moss text-sm font-semibold mt-2 inline-block">ดูรายละเอียด →</a></div></article></div></section>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-mossdark text-cream mt-16"><div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+<p>© 2026 ศุกฤตา วิทยะวรภัทร · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p><p>Portfolio สำหรับ TCAS รอบ Portfolio</p></div></footer>
+<script>
+const fb="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80";
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>{i.src=fb},{once:true});if(i.complete&&!i.naturalWidth)i.src=fb});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>

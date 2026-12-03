@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เกี่ยวกับฉัน | Portfolio ศุกฤตา วิทยะวรภัทร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Sarabun','sans-serif']},colors:{cream:'#f7f3ea',sand:'#e8dfca',bark:'#5b4630',moss:'#4a6741',mossdark:'#385032'}}}}</script>
+</head>
+<body class="font-sans bg-cream text-bark">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-sand">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-bold text-lg">ศุกฤตา<span class="text-moss">.portfolio</span></a>
+<button id="menuBtn" class="md:hidden p-2 text-2xl" aria-label="เมนู">☰</button>
+<nav id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-cream md:bg-transparent p-4 md:p-0 border-b md:border-0 border-sand text-sm font-semibold md:gap-1"><a href="index.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">หน้าแรก</a><a href="about.html" class="block md:inline-block px-3 py-2 rounded-full bg-moss text-white">เกี่ยวกับฉัน</a><a href="projects.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ผลงาน</a><a href="activities.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ติดต่อ</a></nav>
+</div></header>
+
+<section class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-10">
+<div>
+<!-- เปลี่ยนเป็นรูปของคุณ/บรรยากาศการเรียน: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg"></div>
+<div class="md:col-span-2"><h1 class="text-3xl font-bold">เกี่ยวกับฉัน</h1>
+<p class="mt-4 leading-relaxed">ฉันชื่อ ศุกฤตา วิทยะวรภัทร เป็นนักเรียนที่รักการเรียนรู้และชอบแก้ปัญหาด้วยเทคโนโลยี มีประสบการณ์ทำโครงงานวิทยาศาสตร์ พัฒนาเว็บแอป และเป็นผู้นำกิจกรรมจิตอาสาในโรงเรียน (แก้ข้อความนี้เป็นประวัติของคุณ)</p>
+<div class="grid sm:grid-cols-2 gap-4 mt-6">
+<div class="bg-white rounded-xl p-5 shadow-sm"><h3 class="font-bold text-moss">การศึกษา</h3><p class="mt-1">ม.4–ม.6 แผนการเรียนวิทย์-คณิต<br>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></div>
+<div class="bg-white rounded-xl p-5 shadow-sm"><h3 class="font-bold text-moss">เกรดเฉลี่ยสะสม (GPAX)</h3><p class="text-4xl font-bold mt-1">3.85</p><p class="text-xs">(ตัวอย่าง — เปลี่ยนเป็นค่าจริง)</p></div></div>
+<h2 class="text-xl font-bold mt-8">Statement of Purpose</h2>
+<blockquote class="mt-2 border-l-4 border-moss pl-4 italic leading-relaxed">ฉันตั้งใจเข้าศึกษาต่อด้านวิศวกรรมคอมพิวเตอร์ เพราะเชื่อว่าเทคโนโลยีช่วยแก้ปัญหาของสังคมได้จริง ประสบการณ์จากโครงงานและกิจกรรมทำให้ฉันเห็นคุณค่าของการลงมือทำและทำงานร่วมกับผู้อื่น (แก้เป็นเรื่องราวของคุณ)</blockquote></div></section>
+<section class="max-w-6xl mx-auto px-4"><h2 class="text-2xl font-bold mb-4">ทักษะความสามารถ</h2><div class="grid sm:grid-cols-2 gap-4"><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>💻 การเขียนโปรแกรม</span><span>85%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:85%"></div></div></div><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>🔬 วิทยาศาสตร์และการทดลอง</span><span>80%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:80%"></div></div></div><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>🗣️ การนำเสนอ</span><span>85%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:85%"></div></div></div><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>🤝 ภาวะผู้นำและทำงานเป็นทีม</span><span>90%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:90%"></div></div></div><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>🌐 ภาษาอังกฤษ</span><span>80%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:80%"></div></div></div><div class="bg-white rounded-xl p-4 shadow-sm"><div class="flex justify-between font-semibold"><span>🎨 การออกแบบสร้างสรรค์</span><span>75%</span></div><div class="h-2 bg-sand rounded-full mt-2"><div class="h-2 bg-moss rounded-full" style="width:75%"></div></div></div></div></section>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-mossdark text-cream mt-16"><div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+<p>© 2026 ศุกฤตา วิทยะวรภัทร · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p><p>Portfolio สำหรับ TCAS รอบ Portfolio</p></div></footer>
+<script>
+const fb="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80";
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>{i.src=fb},{once:true});if(i.complete&&!i.naturalWidth)i.src=fb});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>

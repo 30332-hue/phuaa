@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio ศุกฤตา วิทยะวรภัทร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Sarabun','sans-serif']},colors:{cream:'#f7f3ea',sand:'#e8dfca',bark:'#5b4630',moss:'#4a6741',mossdark:'#385032'}}}}</script>
+</head>
+<body class="font-sans bg-cream text-bark">
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-sand">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="font-bold text-lg">ศุกฤตา<span class="text-moss">.portfolio</span></a>
+<button id="menuBtn" class="md:hidden p-2 text-2xl" aria-label="เมนู">☰</button>
+<nav id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-cream md:bg-transparent p-4 md:p-0 border-b md:border-0 border-sand text-sm font-semibold md:gap-1"><a href="index.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">หน้าแรก</a><a href="about.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">เกี่ยวกับฉัน</a><a href="projects.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">ผลงาน</a><a href="activities.html" class="block md:inline-block px-3 py-2 rounded-full hover:bg-sand">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block md:inline-block px-3 py-2 rounded-full bg-moss text-white">ติดต่อ</a></nav>
+</div></header>
+
+<section class="max-w-6xl mx-auto px-4 py-12"><h1 class="text-3xl font-bold">ติดต่อฉัน</h1>
+<div class="grid md:grid-cols-2 gap-10 mt-8">
+<div><ul class="space-y-4"><li class="flex gap-3 items-center"><span class="text-2xl">✉️</span><span><b>อีเมล</b><br>sukrita@example.com</span></li><li class="flex gap-3 items-center"><span class="text-2xl">📞</span><span><b>โทรศัพท์</b><br>08x-xxx-xxxx</span></li><li class="flex gap-3 items-center"><span class="text-2xl">💬</span><span><b>Line ID</b><br>@sukrita</span></li><li class="flex gap-3 items-center"><span class="text-2xl">📷</span><span><b>Instagram</b><br>@sukrita.official</span></li></ul>
+<div class="mt-8"><p class="font-semibold mb-2">สแกน QR Code (Line)</p>
+<!-- เปลี่ยนเป็น QR Code ของคุณ: images/qrcode.png -->
+<img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=500&q=80" alt="QR Code" class="w-44 h-44 object-cover rounded-xl border-4 border-sand bg-white"></div></div>
+<form id="form" class="bg-white rounded-2xl p-6 shadow space-y-4">
+<label class="block font-semibold">ชื่อ<input required class="mt-1 w-full border border-sand rounded-lg px-3 py-2 font-normal" placeholder="ชื่อของคุณ"></label>
+<label class="block font-semibold">อีเมล<input required type="email" class="mt-1 w-full border border-sand rounded-lg px-3 py-2 font-normal" placeholder="you@example.com"></label>
+<label class="block font-semibold">ข้อความ<textarea required rows="5" class="mt-1 w-full border border-sand rounded-lg px-3 py-2 font-normal" placeholder="พิมพ์ข้อความ..."></textarea></label>
+<button class="w-full bg-moss hover:bg-mossdark text-white rounded-full py-3 font-semibold">ส่งข้อความ</button>
+<p id="ok" class="hidden text-moss font-semibold text-center">ส่งข้อความเรียบร้อย ขอบคุณค่ะ 🙏</p></form></div></section>
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-mossdark text-cream mt-16"><div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+<p>© 2026 ศุกฤตา วิทยะวรภัทร · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p><p>Portfolio สำหรับ TCAS รอบ Portfolio</p></div></footer>
+<script>
+const fb="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80";
+document.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>{i.src=fb},{once:true});if(i.complete&&!i.naturalWidth)i.src=fb});
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+
+form.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');form.reset()};</script>
+</body>
+</html>
